@@ -1,0 +1,48 @@
+{
+	"name": "4 Players",
+	"player_list": {
+		"w1": "Werewolf",
+		"s1": "Seer",
+		"v1": "Villager",
+		"l1": "Lycan"
+	},
+	"timeline": [
+		{
+			"time": "day1",
+			"alive": [
+				"w1",
+				"s1",
+				"v1",
+				"l1"
+			],
+			"action": [
+				"w1 vote s1",
+				"s1 vote w1",
+				"v1 vote s1",
+				"l1 vote s1"
+			]
+		},
+		{
+			"time": "night1",
+			"alive": [
+				"w1",
+				"v1",
+				"l1"
+			],
+			"action": []
+		},
+		{
+			"time": "day2",
+			"alive": [
+				"w1",
+				"v1",
+				"l1"
+			],
+			"action": [
+				"v1 vote w1",
+				"l1 vote w1"
+			]
+		}
+	],
+	"win": "Villager"
+}

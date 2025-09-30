@@ -1,0 +1,39 @@
+{
+    "name": "Simple test witch",
+    "player_list": {
+        "1": "Werewolf",
+        "2": "Seer",
+        "3": "Witch",
+        "4": "Villager"
+    },
+    "timeline": [
+        {
+            "time": "day1",
+            "alive": ["1", "2", "3", "4"],
+            "action": [
+                "1 vote 4",
+                "3 vote 4",
+                "4 vote 1"
+            ]
+        },
+        {
+            "time": "night1",
+            "alive": ["1", "2", "3"],
+            "action": [
+                "3 reborn 4",
+                "1 kill 2",
+                "2 seer 3 = false"
+            ]
+        },
+        {
+            "time": "day2",
+            "alive": ["1", "3", "4"],
+            "action": [
+                "4 vote 1",
+                "3 vote 1",
+                "1 vote 3"
+            ]
+        }
+    ],
+    "win": "Villager"
+}
